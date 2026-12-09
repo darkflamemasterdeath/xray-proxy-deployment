@@ -712,7 +712,7 @@ ufw status
 
 选择本地，然后把yml导入进去，移动端导入使用同一份配置即可。
 
-![img](.\images\img.png)
+![img](./images/img.png)
 
 ```yml
 
